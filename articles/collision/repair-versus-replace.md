@@ -27,6 +27,6 @@ Do not infer approved repairability from appearance or from a procedure for a di
 
 - Website: https://primeeuroservice.com
 - Telephone: +1 (323) 553-5999
-- Planned service location: 12911 Cerise Ave, Hawthorne, CA 90250, United States.
+- Service area: Hawthorne and Greater Los Angeles, California.
 
-Please contact Prime Euro Service to confirm opening status and service availability. This independent educational article is not an OEM endorsement.
+Please contact Prime Euro Service for service availability. This independent educational article is not an OEM endorsement.

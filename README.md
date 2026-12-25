@@ -10,7 +10,7 @@ Independent educational articles on European automotive repair, collision damage
 
 **Website:** [primeeuroservice.com](https://primeeuroservice.com/) · **Phone:** (323) 553-5999
 
-**Planned service location:** 12911 Cerise Ave, Hawthorne, CA 90250. Please contact the company to confirm opening status and service availability.
+**Service area:** Hawthorne and Greater Los Angeles, California. Please contact the company for service availability.
 
 ## Published technical articles
 
