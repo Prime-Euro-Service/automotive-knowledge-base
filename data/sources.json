@@ -1,0 +1,68 @@
+[
+  {
+    "id": "nhtsa-api",
+    "name": "NHTSA Datasets and APIs",
+    "url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+    "reuse_notes": "Public agency lookup and campaign identifiers; source documents from manufacturers may retain copyright."
+  },
+  {
+    "id": "nhtsa-lookup",
+    "name": "NHTSA vehicle recalls",
+    "url": "https://www.nhtsa.gov/recalls",
+    "reuse_notes": "Public lookup; use official VIN check for vehicle-specific information. Do not retain customer VINs."
+  },
+  {
+    "id": "icar-scans",
+    "name": "I-CAR: pre- and post-repair scanning",
+    "url": "https://rts.i-car.com/14148.html",
+    "reuse_notes": "Link and independently explain general principles; do not copy training text."
+  },
+  {
+    "id": "oem-dir",
+    "name": "OEM1Stop repair information directory",
+    "url": "https://oem1stop.com/",
+    "reuse_notes": "Link to OEM service information; access does not grant redistribution rights."
+  },
+  {
+    "id": "oem-positions",
+    "name": "OEM1Stop: collision position statements",
+    "url": "https://oem1stop.com/position-statements/",
+    "reuse_notes": "Link to manufacturer guidance; verify revision and permissions."
+  },
+  {
+    "id": "tesla-y-2020",
+    "name": "Tesla: 2020\u20132024 Model Y front fascia guidance",
+    "url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_Y/HTML/en-us/GUID-68C87AAD-73AC-48DA-B4A4-A95499CF5A0A.html",
+    "reuse_notes": "Link only; consult exact build and sensor configuration."
+  },
+  {
+    "id": "tesla-y-2025",
+    "name": "Tesla: 2025+ Model Y front fascia guidance",
+    "url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_Y_2025/en-us/GUID-68C87AAD-73AC-48DA-B4A4-A95499CF5A0A.html",
+    "reuse_notes": "Link only; no permission assumed to reproduce diagrams."
+  },
+  {
+    "id": "tesla-structure",
+    "name": "Tesla: Model Y structural repair guidance",
+    "url": "https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_Y/HTML/en-us/GUID-C73E4B36-F7F0-4CA0-87F4-705A45D7D788.html",
+    "reuse_notes": "Link only; not a repair checklist."
+  },
+  {
+    "id": "mb-scans",
+    "name": "Mercedes-Benz USA: Diagnostic repairs following a collision (position statement)",
+    "url": "https://www.oem1stop.com/sites/default/files/MBUSA_Pos_Diagnostic-Repairs-following-a-Collision%281-17%29.pdf",
+    "reuse_notes": "Historical position statement; verify latest OEM requirements before publication."
+  },
+  {
+    "id": "porsche-scans",
+    "name": "I-CAR: Porsche pre- and post-repair system scanning",
+    "url": "https://rts.i-car.com/33827.html",
+    "reuse_notes": "Industry interpretation; confirm current vehicle-specific OEM procedure."
+  },
+  {
+    "id": "tesla-service",
+    "name": "Tesla Service",
+    "url": "https://service.tesla.com/",
+    "reuse_notes": "Free access to service information; no reproduction rights implied."
+  }
+]

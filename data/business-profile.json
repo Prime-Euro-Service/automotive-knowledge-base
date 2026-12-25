@@ -1,0 +1,21 @@
+{
+  "name": "Prime Euro Service LLC",
+  "url": "https://primeeuroservice.com",
+  "telephone": "+13235535999",
+  "address": {
+    "streetAddress": "12911 Cerise Ave",
+    "addressLocality": "Hawthorne",
+    "addressRegion": "CA",
+    "postalCode": "90250",
+    "addressCountry": "US"
+  },
+  "serviceArea": "Greater Los Angeles area, California",
+  "plannedServices": [
+    "European automotive repair",
+    "Collision and body repair",
+    "Mechanical repair",
+    "Refinishing",
+    "Automotive diagnostics"
+  ],
+  "publicationStatus": "draft_pending_operating_status_verification"
+}

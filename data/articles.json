@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "pre-post-repair-scan",
+    "category": "collision",
+    "title": "Why a collision repair may require diagnostic scans before and after the repair",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "icar-scans",
+      "oem-dir"
+    ],
+    "path": "drafts/collision/pre-post-repair-scan.md"
+  },
+  {
+    "slug": "model-y-front-bumper",
+    "category": "tesla",
+    "title": "Tesla Model Y front bumper damage: why the build matters",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "tesla-y-2020",
+      "tesla-y-2025",
+      "tesla-service"
+    ],
+    "path": "drafts/tesla/model-y-front-bumper.md"
+  },
+  {
+    "slug": "post-collision-diagnostics",
+    "category": "mercedes-benz",
+    "title": "Mercedes-Benz collision diagnostics: questions to ask before authorizing repairs",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "mb-scans",
+      "icar-scans",
+      "oem-dir"
+    ],
+    "path": "drafts/mercedes-benz/post-collision-diagnostics.md"
+  },
+  {
+    "slug": "collision-repair-scan",
+    "category": "porsche",
+    "title": "Porsche after an accident: what a diagnostic report can and cannot tell you",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "porsche-scans",
+      "icar-scans",
+      "oem-dir"
+    ],
+    "path": "drafts/porsche/collision-repair-scan.md"
+  },
+  {
+    "slug": "front-impact-estimate",
+    "category": "bmw",
+    "title": "BMW front-end collision estimates: what may be missing from the initial quote",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "oem-dir",
+      "oem-positions",
+      "icar-scans"
+    ],
+    "path": "drafts/bmw/front-impact-estimate.md"
+  },
+  {
+    "slug": "windshield-camera-question",
+    "category": "audi",
+    "title": "Audi windshield replacement: when to ask about camera verification",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "oem-dir",
+      "oem-positions",
+      "icar-scans"
+    ],
+    "path": "drafts/audi/windshield-camera-question.md"
+  },
+  {
+    "slug": "repair-versus-replace",
+    "category": "collision",
+    "title": "Repair or replace a damaged body panel? How to evaluate a proposal",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "oem-dir",
+      "oem-positions"
+    ],
+    "path": "drafts/collision/repair-versus-replace.md"
+  },
+  {
+    "slug": "paint-match",
+    "category": "collision",
+    "title": "Why a paint estimate may include neighboring panels",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "oem-positions",
+      "oem-dir"
+    ],
+    "path": "drafts/collision/paint-match.md"
+  },
+  {
+    "slug": "scanning-versus-calibration",
+    "category": "diagnostics",
+    "title": "Diagnostic scan vs. ADAS calibration: what is the difference?",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "icar-scans",
+      "oem-dir"
+    ],
+    "path": "drafts/diagnostics/scanning-versus-calibration.md"
+  },
+  {
+    "slug": "recall-vs-tsb",
+    "category": "nhtsa",
+    "title": "Recall vs. technical service bulletin: where drivers can check",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "nhtsa-api",
+      "nhtsa-lookup"
+    ],
+    "path": "drafts/nhtsa/recall-vs-tsb.md"
+  },
+  {
+    "slug": "model-y-structural-damage",
+    "category": "tesla",
+    "title": "Tesla Model Y structural damage: why a general body repair estimate is not enough",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "tesla-structure",
+      "tesla-service",
+      "oem-dir"
+    ],
+    "path": "drafts/tesla/model-y-structural-damage.md"
+  },
+  {
+    "slug": "estimate-supplement",
+    "category": "collision",
+    "title": "Why an automotive collision estimate may change after inspection",
+    "status": "draft",
+    "reviewer": null,
+    "reviewed_on": null,
+    "source_ids": [
+      "icar-scans",
+      "oem-dir"
+    ],
+    "path": "drafts/collision/estimate-supplement.md"
+  }
+]
