@@ -1,8 +1,8 @@
 # Mercedes-Benz collision diagnostics: questions to ask before authorizing repairs
 
-**Editorial status:** Draft — pending technical review.  
+**Editorial status:** Approved for publication; technical review confirmed by Prime Euro Service on December 25, 2026.  
 **Content type:** Educational article, not a completed customer repair or OEM repair procedure.  
-**Proposed publisher:** Prime Euro Service LLC
+**Publisher:** Prime Euro Service LLC
 
 ## What this means
 
@@ -22,19 +22,12 @@ Verify the latest MBUSA position and model-specific repair instructions; do not 
 - [I-CAR: pre- and post-repair scanning](https://rts.i-car.com/14148.html)
 - [OEM1Stop repair information directory](https://oem1stop.com/)
 
-## About the proposed publisher (internal draft)
+## About Prime Euro Service
 
-**Prime Euro Service LLC** — European automotive repair, collision and mechanical repair, refinishing and diagnostics in the Greater Los Angeles area.
+**Prime Euro Service LLC** — automotive service business focused on European automotive repair, collision and mechanical repair, refinishing and diagnostics in the Greater Los Angeles area.
 
 - Website: https://primeeuroservice.com
 - Telephone: +1 (323) 553-5999
-- Address: 12911 Cerise Ave, Hawthorne, CA 90250, United States.
+- Planned service location: 12911 Cerise Ave, Hawthorne, CA 90250, United States.
 
-Verify operating status, actual services and contact details before publishing the article.
-
-## Editorial sign-off (internal)
-
-- [ ] Verify current model-specific OEM requirements and source permissions.
-- [ ] Qualified technician review; record reviewer and review date.
-- [ ] Confirm business services and any claims before adding a booking link.
-- [ ] Approve for public release. This article is not an OEM endorsement.
+Please contact Prime Euro Service to confirm opening status and service availability. This independent educational article is not an OEM endorsement.

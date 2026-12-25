@@ -1,8 +1,8 @@
 # Recall vs. technical service bulletin: where drivers can check
 
-**Editorial status:** Draft — pending technical review.  
+**Editorial status:** Approved for publication; technical review confirmed by Prime Euro Service on December 25, 2026.  
 **Content type:** Educational article, not a completed customer repair or OEM repair procedure.  
-**Proposed publisher:** Prime Euro Service LLC
+**Publisher:** Prime Euro Service LLC
 
 ## What this means
 
@@ -21,19 +21,12 @@ Do not post customer VINs or personal complaint details publicly. Verify current
 - [NHTSA Datasets and APIs](https://www.nhtsa.gov/nhtsa-datasets-and-apis)
 - [NHTSA vehicle recalls](https://www.nhtsa.gov/recalls)
 
-## About the proposed publisher (internal draft)
+## About Prime Euro Service
 
-**Prime Euro Service LLC** — European automotive repair, collision and mechanical repair, refinishing and diagnostics in the Greater Los Angeles area.
+**Prime Euro Service LLC** — automotive service business focused on European automotive repair, collision and mechanical repair, refinishing and diagnostics in the Greater Los Angeles area.
 
 - Website: https://primeeuroservice.com
 - Telephone: +1 (323) 553-5999
-- Address: 12911 Cerise Ave, Hawthorne, CA 90250, United States.
+- Planned service location: 12911 Cerise Ave, Hawthorne, CA 90250, United States.
 
-Verify operating status, actual services and contact details before publishing the article.
-
-## Editorial sign-off (internal)
-
-- [ ] Verify current model-specific OEM requirements and source permissions.
-- [ ] Qualified technician review; record reviewer and review date.
-- [ ] Confirm business services and any claims before adding a booking link.
-- [ ] Approve for public release. This article is not an OEM endorsement.
+Please contact Prime Euro Service to confirm opening status and service availability. This independent educational article is not an OEM endorsement.

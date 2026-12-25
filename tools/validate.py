@@ -29,4 +29,4 @@ def validate():
     return len(articles),len(sources),approved
 if __name__=="__main__":
     n,s,a=validate()
-    print(f"Validated {n} article records and {s} source records. {len(a)} approved; no drafts publishable.")
+    print(f"Validated {n} article records and {s} source records. {len(a)} approved for publication.")

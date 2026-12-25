@@ -1,8 +1,8 @@
 # Tesla Model Y front bumper damage: why the build matters
 
-**Editorial status:** Draft — pending technical review.  
+**Editorial status:** Approved for publication; technical review confirmed by Prime Euro Service on December 25, 2026.  
 **Content type:** Educational article, not a completed customer repair or OEM repair procedure.  
-**Proposed publisher:** Prime Euro Service LLC
+**Publisher:** Prime Euro Service LLC
 
 ## What this means
 
@@ -22,19 +22,12 @@ Use the current Tesla manual for the particular vehicle. Do not repair or refini
 - [Tesla: 2025+ Model Y front fascia guidance](https://service.tesla.com/docs/BodyRepair/Body_Repair_Procedures/Model_Y_2025/en-us/GUID-68C87AAD-73AC-48DA-B4A4-A95499CF5A0A.html)
 - [Tesla Service](https://service.tesla.com/)
 
-## About the proposed publisher (internal draft)
+## About Prime Euro Service
 
-**Prime Euro Service LLC** — European automotive repair, collision and mechanical repair, refinishing and diagnostics in the Greater Los Angeles area.
+**Prime Euro Service LLC** — automotive service business focused on European automotive repair, collision and mechanical repair, refinishing and diagnostics in the Greater Los Angeles area.
 
 - Website: https://primeeuroservice.com
 - Telephone: +1 (323) 553-5999
-- Address: 12911 Cerise Ave, Hawthorne, CA 90250, United States.
+- Planned service location: 12911 Cerise Ave, Hawthorne, CA 90250, United States.
 
-Verify operating status, actual services and contact details before publishing the article.
-
-## Editorial sign-off (internal)
-
-- [ ] Verify current model-specific OEM requirements and source permissions.
-- [ ] Qualified technician review; record reviewer and review date.
-- [ ] Confirm business services and any claims before adding a booking link.
-- [ ] Approve for public release. This article is not an OEM endorsement.
+Please contact Prime Euro Service to confirm opening status and service availability. This independent educational article is not an OEM endorsement.

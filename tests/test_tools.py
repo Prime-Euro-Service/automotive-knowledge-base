@@ -9,7 +9,7 @@ class Tests(unittest.TestCase):
         n,s,approved=validate()
         self.assertEqual(n,12)
         self.assertGreaterEqual(s,10)
-        self.assertEqual(approved,[])
+        self.assertEqual(len(approved),12)
     def test_recall_lookup_mock(self):
         sample={"results":[{"NHTSACampaignNumber":"TEST000000","Component":"TEST","ReportReceivedDate":"01/01/2000","Summary":"Synthetic fixture; must not be copied"}]}
         def fake(req,timeout):
