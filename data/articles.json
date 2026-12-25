@@ -160,5 +160,249 @@
       "oem-dir"
     ],
     "path": "articles/collision/estimate-supplement.md"
+  },
+  {
+    "slug": "check-engine-light",
+    "category": "problems",
+    "title": "Check engine light: flashing vs. steady",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "aaa-engine",
+      "aaa-warning",
+      "oem-dir"
+    ],
+    "path": "articles/problems/check-engine-light.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "overheating-and-coolant-loss",
+    "category": "problems",
+    "title": "Overheating and coolant loss",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "aaa-warning",
+      "aaa-care",
+      "oem-dir"
+    ],
+    "path": "articles/problems/overheating-and-coolant-loss.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "oil-leaks-and-oil-consumption",
+    "category": "problems",
+    "title": "Oil leaks and oil consumption",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "aaa-warning",
+      "vw-oil",
+      "oem-dir"
+    ],
+    "path": "articles/problems/oil-leaks-and-oil-consumption.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "air-suspension-sagging",
+    "category": "problems",
+    "title": "Air suspension sagging",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "mb-air-strut",
+      "oem-dir"
+    ],
+    "path": "articles/problems/air-suspension-sagging.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "battery-drain-and-no-start",
+    "category": "problems",
+    "title": "Battery drain and no-start",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "aaa-electric",
+      "aaa-care",
+      "oem-dir",
+      "nhtsa-ev"
+    ],
+    "path": "articles/problems/battery-drain-and-no-start.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "brake-noise-and-vibration",
+    "category": "problems",
+    "title": "Brake noise and vibration",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "aaa-brake",
+      "aaa-care",
+      "oem-dir"
+    ],
+    "path": "articles/problems/brake-noise-and-vibration.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "after-a-collision",
+    "category": "collision",
+    "title": "What to do after a collision",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "ca-dmv-collision",
+      "ca-doi-claim",
+      "nhtsa-ev",
+      "ca-bar-repair"
+    ],
+    "path": "articles/collision/after-a-collision.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "hidden-damage",
+    "category": "collision",
+    "title": "Hidden damage behind a bumper",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "ca-bar-inspect",
+      "oem-dir",
+      "icar-scans"
+    ],
+    "path": "articles/collision/hidden-damage.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "insurance-claims-california",
+    "category": "collision",
+    "title": "Insurance claims and body shops in California",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "ca-doi-claim",
+      "ca-doi-rights",
+      "ca-bar-wir"
+    ],
+    "path": "articles/collision/insurance-claims-california.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "repair-estimates-california",
+    "category": "rights",
+    "title": "Repair estimates and your rights in California",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "ca-bar-repair",
+      "ca-bar-wir"
+    ],
+    "path": "articles/rights/repair-estimates-california.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "bmw",
+    "category": "brands",
+    "title": "BMW: common problems and what to check",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "bmw-n20-thermostat",
+      "bmw-18v248",
+      "bmw-water-pump-current",
+      "nhtsa-lookup",
+      "oem-dir"
+    ],
+    "path": "articles/brands/bmw.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "mercedes-benz",
+    "category": "brands",
+    "title": "Mercedes-Benz: common problems and what to check",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "mb-air-strut",
+      "mb-scans",
+      "oem-dir"
+    ],
+    "path": "articles/brands/mercedes-benz.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "audi-volkswagen",
+    "category": "brands",
+    "title": "Audi and Volkswagen: common problems and what to check",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "audi-tsfi-oil",
+      "vw-oil",
+      "oem-dir"
+    ],
+    "path": "articles/brands/audi-volkswagen.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "porsche",
+    "category": "brands",
+    "title": "Porsche: common problems and what to check",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "porsche-cover",
+      "oem-dir",
+      "nhtsa-communications"
+    ],
+    "path": "articles/brands/porsche.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "land-rover",
+    "category": "brands",
+    "title": "Land Rover and Range Rover: common problems and what to check",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "jlr-coolant",
+      "nhtsa-communications",
+      "oem-dir"
+    ],
+    "path": "articles/brands/land-rover.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "tesla",
+    "category": "brands",
+    "title": "Tesla: common alerts and collision repair",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-25",
+    "source_ids": [
+      "tesla-alerts",
+      "tesla-owner-y",
+      "tesla-flood",
+      "nhtsa-ev",
+      "tesla-service"
+    ],
+    "path": "articles/brands/tesla.md",
+    "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
   }
 ]
