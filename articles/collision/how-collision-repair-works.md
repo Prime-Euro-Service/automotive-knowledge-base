@@ -67,6 +67,7 @@ Next: [Hidden damage](hidden-damage.md) · [Scans and ADAS calibration](../diagn
 - Website: https://primeeuroservice.com
 - Telephone: +1 (323) 553-5999
 - Address: 12911 Cerise Ave, Hawthorne, CA 90250
+- California BAR registration: ARD 318912
 
 This is general educational information, not a vehicle-specific diagnosis, OEM procedure, legal advice or manufacturer endorsement.
 
