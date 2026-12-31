@@ -4,17 +4,24 @@
   </a>
 </div>
 
-# Prime Euro Service — Automotive Knowledge Base
+# Prime Euro Service: European Car Repair and Collision Guide
 
-Independent educational articles on European automotive repair, collision damage assessment, mechanical and electronic diagnostics, and public vehicle safety information, published by **Prime Euro Service LLC** in the Greater Los Angeles area.
+European car repair, plus accident, insurance and collision help for all makes in Los Angeles. Independent educational articles published by **Prime Euro Service LLC**, a collision and mechanical repair shop in Hawthorne, California.
 
 **Website:** [primeeuroservice.com](https://primeeuroservice.com/) · **Phone:** (323) 553-5999
 
-**Service area:** Hawthorne and Greater Los Angeles, California. Please contact the company for service availability.
+**Address:** 12911 Cerise Ave, Hawthorne, CA 90250 · **Service area:** Hawthorne and Greater Los Angeles, California
+
+## After a car accident: start here
+
+- [What to do after a car accident in Los Angeles](articles/collision/after-a-collision.md)
+- [How to open a car insurance claim in California](articles/collision/insurance-claims-california.md)
+- [Why get a body shop estimate after an accident](articles/collision/why-get-a-body-shop-estimate.md)
+- [How collision repair works, step by step](articles/collision/how-collision-repair-works.md)
 
 ## Published technical articles
 
-Technical review confirmed by the company on December 25, 2026. These original articles provide general educational information and link to relevant public sources; they are not vehicle-specific OEM repair instructions.
+Technical review confirmed by the company in December 2026. These original articles provide general educational information and link to relevant public sources; they are not vehicle-specific OEM repair instructions.
 
 - [Why a collision repair may require diagnostic scans before and after the repair](articles/collision/pre-post-repair-scan.md)
 - [Tesla Model Y front bumper damage: why the build matters](articles/tesla/model-y-front-bumper.md)
@@ -43,9 +50,7 @@ Technical review confirmed by the company on December 25, 2026. These original a
 
 ### Collision and California consumer information
 
-- [What to do after a collision](articles/collision/after-a-collision.md)
 - [Hidden damage behind a bumper](articles/collision/hidden-damage.md)
-- [Insurance claims and body shops in California](articles/collision/insurance-claims-california.md)
 
 ### California repair estimates
 
