@@ -10,7 +10,9 @@ European car repair, plus accident, insurance and collision help for all makes i
 
 **Website:** [primeeuroservice.com](https://primeeuroservice.com/) · **Phone:** (323) 553-5999
 
-**Address:** 12911 Cerise Ave, Hawthorne, CA 90250 · **Service area:** Hawthorne and Greater Los Angeles, California
+**Address:** 12911 Cerise Ave, Hawthorne, CA 90250 · **California BAR registration:** ARD 318912
+
+**Service area:** Hawthorne and Greater Los Angeles, California
 
 ## After a car accident: start here
 
