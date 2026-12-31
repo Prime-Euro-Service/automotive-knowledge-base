@@ -254,15 +254,16 @@
   {
     "slug": "after-a-collision",
     "category": "collision",
-    "title": "What to do after a collision",
+    "title": "What to do after a car accident in Los Angeles",
     "status": "approved",
     "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
-    "reviewed_on": "2026-12-25",
+    "reviewed_on": "2026-12-30",
     "source_ids": [
       "ca-dmv-collision",
       "ca-doi-claim",
       "nhtsa-ev",
-      "ca-bar-repair"
+      "ca-bar-repair",
+      "lapd-collision"
     ],
     "path": "articles/collision/after-a-collision.md",
     "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
@@ -285,14 +286,17 @@
   {
     "slug": "insurance-claims-california",
     "category": "collision",
-    "title": "Insurance claims and body shops in California",
+    "title": "How to open a car insurance claim in California",
     "status": "approved",
     "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
-    "reviewed_on": "2026-12-25",
+    "reviewed_on": "2026-12-30",
     "source_ids": [
       "ca-doi-claim",
       "ca-doi-rights",
-      "ca-bar-wir"
+      "ca-bar-wir",
+      "ca-ccr-26958",
+      "uphelp-deadlines",
+      "ca-courts-sol"
     ],
     "path": "articles/collision/insurance-claims-california.md",
     "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
@@ -404,5 +408,34 @@
     ],
     "path": "articles/brands/tesla.md",
     "origin": "Adapted from company-supplied European Car and Tesla Repair Guide; source screening and editorial adaptation."
+  },
+  {
+    "slug": "how-collision-repair-works",
+    "category": "collision",
+    "title": "How collision repair works, step by step",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-30",
+    "source_ids": [
+      "ca-bar-wir",
+      "ca-bar-inspect"
+    ],
+    "path": "articles/collision/how-collision-repair-works.md",
+    "origin": "Original company guide with source screening."
+  },
+  {
+    "slug": "why-get-a-body-shop-estimate",
+    "category": "collision",
+    "title": "Why get a body shop estimate after an accident",
+    "status": "approved",
+    "reviewer": "Company-designated technical reviewer (review confirmed by company representative)",
+    "reviewed_on": "2026-12-30",
+    "source_ids": [
+      "icar-hidden",
+      "ca-doi-rights",
+      "ca-bar-wir"
+    ],
+    "path": "articles/collision/why-get-a-body-shop-estimate.md",
+    "origin": "Original company guide with source screening."
   }
 ]

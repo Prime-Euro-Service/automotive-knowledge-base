@@ -208,5 +208,35 @@
     "name": "Tesla: submerged vehicle guidance",
     "url": "https://www.tesla.com/support/submerged-vehicle-guidance",
     "reuse_notes": "Public reference verified during editorial source screening; link only, use current vehicle-specific instructions. No permission to reproduce third-party documents assumed."
+  },
+  {
+    "id": "lapd-collision",
+    "name": "LAPD: what to do in a traffic collision",
+    "url": "https://www.lapdonline.org/what-should-i-do-if-i-get-in-a-traffic-collision/",
+    "reuse_notes": "Public guidance; link and independently explain."
+  },
+  {
+    "id": "ca-ccr-26958",
+    "name": "California Code of Regulations, title 10, section 2695.8",
+    "url": "https://www.law.cornell.edu/regulations/california/10-CCR-2695.8",
+    "reuse_notes": "Public guidance; link and independently explain."
+  },
+  {
+    "id": "uphelp-deadlines",
+    "name": "United Policyholders: insurance claim rules in California",
+    "url": "https://uphelp.org/claim-guidance-publications/insurance-claim-rules-in-california-2023/",
+    "reuse_notes": "Public guidance; link and independently explain."
+  },
+  {
+    "id": "ca-courts-sol",
+    "name": "California Courts: deadlines to sue",
+    "url": "https://selfhelp.courts.ca.gov/civil-lawsuit/statute-limitations",
+    "reuse_notes": "Public guidance; link and independently explain."
+  },
+  {
+    "id": "icar-hidden",
+    "name": "I-CAR: checking for hidden damage",
+    "url": "https://rts.i-car.com/crn-1406.html",
+    "reuse_notes": "Public guidance; link and independently explain."
   }
 ]
