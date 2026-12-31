@@ -9,6 +9,11 @@
     "postalCode": "90250",
     "addressCountry": "US"
   },
+  "registration": {
+    "agency": "California Bureau of Automotive Repair",
+    "type": "Automotive Repair Dealer",
+    "number": "318912"
+  },
   "serviceArea": "Greater Los Angeles area, California",
   "services": [
     "European automotive repair",
